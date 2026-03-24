@@ -1,0 +1,108 @@
+// 字体
+$font-color-dark: #fdfafa;
+$font-color-light: #000;
+
+// 背景
+$bg-img-desktop-light: url("../assets/background.jpg");
+$bg-img-desktop-dark: url("../assets/background-dark.jpg");
+$bg-img-phone-light: url("../assets/background-phone.jpg");
+$bg-img-phone-dark: url("../assets/background-phone-dark.jpg");
+
+$bg-img: $bg-img-desktop-light;
+$font-color: $font-color-light;
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  text-align: center;
+}
+
+// 统一主题 mixin，通过参数控制
+@mixin apply-theme($isDarkMode: false) {
+    
+    // 桌面设备
+    @media (min-width: 768px) {
+      $bg-img:if(sass($isDarkMode):$bg-img-desktop-dark; else:$bg-img-desktop-light;);
+      color: if(sass($isDarkMode):$font-color-dark;else:$font-color-light);
+      background-image:$bg-img;
+    }
+    
+    // 手机设备
+    @media (max-width: 767px) {
+      $bg-img:if(sass($isDarkMode):$bg-img-phone-dark;else: $bg-img-phone-light);
+      color: if(sass($isDarkMode):$font-color-dark;else:$font-color-light);
+      background-image:$bg-img;
+    }
+}
+
+@mixin page-title-box($height, $with) {
+  margin: auto;
+  display: inline-block;
+  align-items: center;
+  height: $height;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  width: $with;
+}
+
+@mixin one-line-title($height, $fontRatio: 0.8) {
+  display: block;
+  height: $height;
+  width: 100%;
+  font-size: $height*$fontRatio;
+  text-align: center;
+  line-height: $height;
+  margin: auto;
+}
+
+// 线边框
+@mixin line-border($position: bottom, $width: 1px, $style: dashed, $color: #ccc) {
+  border: none;
+
+  @if $position ==top {
+    border-top: $width $style $color;
+  }
+
+  @else if $position ==right {
+    border-right: $width $style $color;
+  }
+
+  @else if $position ==bottom {
+    border-bottom: $width $style $color;
+  }
+
+  @else if $position ==left {
+    border-left: $width $style $color;
+  }
+
+  @else if $position ==horizontal {
+    border-top: $width $style $color;
+    border-bottom: $width $style $color;
+  }
+
+  @else if $position ==vertical {
+    border-left: $width $style $color;
+    border-right: $width $style $color;
+  }
+
+  @else {
+    border: $width $style $color;
+  }
+
+  margin-top: 2px;
+  margin-bottom: 3px;
+  width: 100%;
+}
+
+.line-border-bottom {
+  display: inline-block;
+  @include line-border($position: bottom, $width: 2px, $style: dashed, $color: #ccc);
+}
+
+.line-border-top {
+  display: inline-block;
+  @include line-border($position: top, $width: 2px, $style: dashed, $color: #ccc);
+}

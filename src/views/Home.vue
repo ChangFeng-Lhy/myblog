@@ -15,6 +15,7 @@ import HomeBody from "../components/Home/HomeBody.vue";
 
 <style scoped>
 .home{
+  color: inherit;
   overflow-y: auto;
 }
 

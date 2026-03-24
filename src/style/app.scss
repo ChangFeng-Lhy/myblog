@@ -1,0 +1,41 @@
+@use "./basis" as *;
+
+// @mixin app-before($darkmode){
+
+//   @if($darkmode){
+//     @media (max-width: 767px) {
+//     }
+//     // 非手机设备
+//     @media (min-width: 768px) {
+//       @include dark-theme-desktop;
+//     }
+//   }
+//   @else{
+//     @media (max-width: 767px) {
+//     }
+//     // 非手机设备
+//     @media (min-width: 768px) {
+//       @include light-theme-desktop;
+//     }
+//   }
+// }
+
+.main{
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-repeat: no-repeat; // 不重复
+  background-size: cover; // 等比例缩放
+  background-position: center; 
+  background-attachment: fixed;
+
+  // 默认亮色主题
+  @include apply-theme($isDarkMode: false);
+
+  // 暗色主题
+  &.dark {
+    @include apply-theme($isDarkMode: true);
+  }
+}
+

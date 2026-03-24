@@ -2,11 +2,11 @@
 <template>
   <div class="site-title-box">
     <div class="site-main-title">
-      我是主标题
+      Chang Feng
     </div>
     <div class="site-sub-title">
       <em>
-        我是副标题
+        深爱如长风 知你莫如雪
       </em>
     </div>
 
@@ -20,7 +20,7 @@
 
 <style lang="scss" scoped>
 
-@use "@/style/globalVar" as vars;
+@use "@/style/basis" as vars;
 
 
 .site-title-box{

@@ -7,14 +7,13 @@
   <div class="header-other">
     <router-link to="/article" class="other-item">文章</router-link>
     <router-link to="/tools" class="other-item">应用</router-link>
-    <router-link to="/archive"  class="other-item">归档</router-link>
-    <div class="other-item">
-      友链
-    </div>
+    <router-link to="/friendLink" class="other-item">友链</router-link>
     <router-link to="/about" class="other-item">关于</router-link>
   </div>
   <div class="header-basis header-switch">
-
+    <el-button size="large" @click="changeTheme">
+      按钮
+    </el-button>
   </div>
 </div>
 </template>
@@ -28,18 +27,24 @@ import { library } from '@fortawesome/fontawesome-svg-core'
 import { far } from '@fortawesome/free-regular-svg-icons'
 
 library.add(far)
+import {useThemeStore} from "@/utils/data/themeStore.ts";
+
+const themeStore = useThemeStore()
+
+const changeTheme=()=>{
+  themeStore.changeTheme()
+}
 
 
 </script>
 
-<style scoped>
+<style lang="scss" scoped>
+@use '@/style/basis' as *;
 
 a{
   text-decoration: none;
   color: inherit;
 }
-
-
 
 .app-header{
   display: grid;
@@ -47,7 +52,7 @@ a{
   align-items: center;
   width: 100%;
   height: 12vh;
-  color: black;
+  color: var($font-color);
   background: transparent;
 }
 
@@ -78,14 +83,13 @@ a{
 .home-icon{
   margin: auto;
   height: 90%;
-  color: white;
 }
 
 .other-item{
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 20%;
+  width: 25%;
   height: 100%;
   margin: auto;
 }

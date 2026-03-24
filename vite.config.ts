@@ -18,7 +18,7 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src'), // 关键配置
+      '@': path.resolve(__dirname, './src'),
     }
   },
 
@@ -29,7 +29,7 @@ export default defineConfig({
          * '@import "@/assets/scss/globalVariable1.scss";
          * @import"@/assets/scss/globalVariable2.scss";'
          **/
-        additionalData: '@use "@/style/globalVar.scss";',
+        // additionalData: '@use "@/style/globalVar.scss";',
       }
     }
   },

@@ -5,7 +5,7 @@ cd e:\code\web\myblog
 docker build -t myblog:latest .
 
 # 3. 运行容器
-docker run -d -p 8080:80 --name myblog-app myblog:latest
+docker run -d -p 3398:80 --name myblog-app myblog:latest
 
 # 4. 查看容器状态
 docker ps
@@ -21,3 +21,7 @@ docker rm myblog-app
 
 # 8. 删除镜像
 docker rmi myblog:latest
+
+
+防火墙
+sudo ufw allow 3398/tcp

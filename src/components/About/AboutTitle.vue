@@ -2,7 +2,6 @@
 <template>
 <div class="about-title-box">
   <p class="about-title">关于我</p>
-  <p class="about-sub-title">副标题</p>
 </div>
 </template>
 
@@ -13,20 +12,20 @@
 
 <style lang="scss" scoped>
 
-@use "@/style/globalVar" as vars;
+@use "@/style/basis" as vars;
 
 .about-title-box{
   max-width: 100%;
-  @include vars.page-title-box(40vh,90%);
+  @include vars.page-title-box(20vh,90%);
 }
 
 .about-title{
-  @include vars.one-line-title(20vh);
+  @include vars.one-line-title(15vh);
 }
 
-.about-sub-title{
-  @include vars.one-line-title(10vh);
-}
+//.about-sub-title{
+//  @include vars.one-line-title(10vh);
+//}
 
 
 </style>
