@@ -1,33 +1,33 @@
 
 <template>
   <div class="home-left">
-    <ArticleCard
+    <PostCard
         head="测试卡片1"
         category="前端"
         :labels="data"
         link="/"
         content="测试内容测试内容测试内容"
-    ></ArticleCard>
-    <ArticleCard
+    ></PostCard>
+    <PostCard
         head="测试卡片2"
         category="前端"
         :labels="data"
         link="/"
         content="测试内容测试内容测试内容"
-    ></ArticleCard>
-    <ArticleCard
+    ></PostCard>
+    <PostCard
         head="测试卡片3"
         category="前端"
         :labels="data"
         link="/"
         content="测试内容测试内容测试内容"
-    ></ArticleCard>
+    ></PostCard>
   </div>
 </template>
 
 <script setup lang="ts">
 
-import ArticleCard from "@/components/ArticleCard.vue";
+import PostCard from "@/components/PostCard.vue";
 
 const data = ["测试1","测试2"]
 

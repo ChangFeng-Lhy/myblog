@@ -1,24 +1,5 @@
 @use "./basis" as *;
 
-// @mixin app-before($darkmode){
-
-//   @if($darkmode){
-//     @media (max-width: 767px) {
-//     }
-//     // 非手机设备
-//     @media (min-width: 768px) {
-//       @include dark-theme-desktop;
-//     }
-//   }
-//   @else{
-//     @media (max-width: 767px) {
-//     }
-//     // 非手机设备
-//     @media (min-width: 768px) {
-//       @include light-theme-desktop;
-//     }
-//   }
-// }
 
 .main{
 

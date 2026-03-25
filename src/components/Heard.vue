@@ -5,7 +5,7 @@
     </font-awesome-icon>
   </router-link>
   <div class="header-other">
-    <router-link to="/article" class="other-item">文章</router-link>
+    <router-link to="/post" class="other-item">文章</router-link>
     <router-link to="/tools" class="other-item">应用</router-link>
     <router-link to="/friendLink" class="other-item">友链</router-link>
     <router-link to="/about" class="other-item">关于</router-link>
@@ -52,7 +52,7 @@ a{
   align-items: center;
   width: 100%;
   height: 12vh;
-  color: var($font-color);
+  color: var($basis-color);
   background: transparent;
 }
 

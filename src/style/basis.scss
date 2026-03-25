@@ -9,14 +9,15 @@ $bg-img-phone-light: url("../assets/background-phone.jpg");
 $bg-img-phone-dark: url("../assets/background-phone-dark.jpg");
 
 $bg-img: $bg-img-desktop-light;
-$font-color: $font-color-light;
+$basis-color: $font-color-light;
+$basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大于10px的 单位均使用这个
 
-@mixin flex-center {
+%flex-center {
   display: flex;
   justify-content: center;
   flex-direction: column;
+  margin: auto;
   width: 100%;
-  text-align: center;
 }
 
 // 统一主题 mixin，通过参数控制
@@ -24,14 +25,15 @@ $font-color: $font-color-light;
     
     // 桌面设备
     @media (min-width: 768px) {
+      $basis-color:if(sass($isDarkMode):$font-color-dark;else:$font-color-light;);
       $bg-img:if(sass($isDarkMode):$bg-img-desktop-dark; else:$bg-img-desktop-light;);
-      color: if(sass($isDarkMode):$font-color-dark;else:$font-color-light);
+      color: $basis-color;
       background-image:$bg-img;
     }
     
     // 手机设备
     @media (max-width: 767px) {
-      $bg-img:if(sass($isDarkMode):$bg-img-phone-dark;else: $bg-img-phone-light);
+      $bg-img:if(sass($isDarkMode):$bg-img-phone-dark;else: $bg-img-phone-light;);
       color: if(sass($isDarkMode):$font-color-dark;else:$font-color-light);
       background-image:$bg-img;
     }

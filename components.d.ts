@@ -13,7 +13,9 @@ declare module 'vue' {
   export interface GlobalComponents {
     AboutBody: typeof import('./src/components/About/AboutBody.vue')['default']
     AboutTitle: typeof import('./src/components/About/AboutTitle.vue')['default']
+    ArticleBody: typeof import('./src/components/Post/ArticleBody.vue')['default']
     ArticleCard: typeof import('./src/components/ArticleCard.vue')['default']
+    ArticleTitle: typeof import('./src/components/Post/ArticleTitle.vue')['default']
     Avatar: typeof import('./src/components/About/Avatar.vue')['default']
     Clock: typeof import('./src/components/Tools/clock.vue')['default']
     ElButton: typeof import('element-plus/es')['ElButton']
@@ -29,6 +31,10 @@ declare module 'vue' {
     HomeSignature: typeof import('./src/components/Home/HomeSignature.vue')['default']
     HomeTitle: typeof import('./src/components/Home/HomeTitle.vue')['default']
     LineBorder: typeof import('./src/components/LineBorder.vue')['default']
+    PostBody: typeof import('./src/components/Post/PostBody.vue')['default']
+    PostCard: typeof import('./src/components/PostCard.vue')['default']
+    PostSidebar: typeof import('./src/components/Post/PostSidebar.vue')['default']
+    PostTitle: typeof import('./src/components/Post/PostTitle.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
   }

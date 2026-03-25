@@ -11,15 +11,6 @@ export const useThemeStore = defineStore('theme', {
     actions: {
         changeTheme() {
             this.isDarkMode = !this.isDarkMode
-        }
+        },
     },
 })
-
-// export const useThemeStore = defineStore('theme', () => {
-//     const isDarkMode = ref(false)
-//     function changeTheme() {
-//         isDarkMode.value = !isDarkMode.value
-//     }
-//
-//     return { isDarkMode, changeTheme}
-// })

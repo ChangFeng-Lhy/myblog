@@ -1,15 +1,15 @@
 
 <template>
   <router-link :to="link" class="article-card-container">
-    <h2>{{head}}</h2>
+    <div class="article-card-head">{{props.head}}</div>
     <div class="line-border-bottom"></div>
     <div class="card-content-box">
-      {{content}}
+      {{props.content}}
     </div>
     <div class="line-border-top"></div>
     <div class="card-footer-box">
       <div class="label-container">
-        <router-link  v-for="(item,index) in labels" class="label-item" :to="computedPath(item)">
+        <router-link  v-for="(item,index) in labels" class="label-item" :to="computedPath(item)" :key="index">
           {{item}}
         </router-link>
       </div>
@@ -50,16 +50,9 @@ const props = defineProps<Props>()
 
 <style lang="scss" scoped>
 
-$basisSize : 10vw;
-
 a{
   text-decoration: none;
   color: inherit;
-}
-
-h2{
-  text-align: center;
-  height: 10%;
 }
 
 .article-card-container {
@@ -90,6 +83,13 @@ h2{
   height: 43vh;
   margin-right: 8%;
   width: 75%;
+}
+
+.article-card-head{
+  text-align: center;
+  margin-bottom: 2px;
+  font-size: 1.2rem;
+  height: 15%;
 }
 
 .card-content-box{

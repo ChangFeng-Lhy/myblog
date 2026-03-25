@@ -2,7 +2,7 @@ import {createMemoryHistory, createRouter,} from 'vue-router'
 import Home from '../views/Home.vue'
 import Tools from "../views/Tools.vue";
 import About from "../views/About.vue";
-import Article from "../views/Article.vue";
+import Post from "../views/Post.vue";
 import Archive from "../views/Archive.vue";
 import FriendLink from "../views/FriendLink.vue";
 
@@ -12,8 +12,8 @@ const routes = [
         component: Home
     },
     {
-      path: '/article',
-      component: Article
+      path: '/post',
+      component: Post
     },
     {
         path: '/tools',
