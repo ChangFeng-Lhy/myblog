@@ -1,37 +1,45 @@
 <template>
   <div class="post-body">
-    <textarea v-model="value" @input="handleChange" style="width: 500px;height: 500px;"></textarea>
-    <div class="markdown-body" v-html="innerHtml"></div>
+    <div class="markdown-body" v-html="innerHtml" ref="postBodyRef"></div>
   </div>
 </template>
 
-
 <script lang="ts" setup>
-import { marked, Renderer } from 'marked'
-import { ref, computed } from 'vue';
-import hljs from 'highlight.js'
-import "highlight.js/scss/dark.scss"
+import { copyCode } from '@/logic/MDRenderer';
+import { useRenderedStore } from '@/utils/data/renderedStore';
+import { marked, use } from 'marked'
+import { ref, computed, onMounted } from 'vue';
 
-const value = ref('')
 
-const renderer = new Renderer();
+const value = ref('```javascript\n console.log("Hello World");\nimport { ref, computed } from;\n```')
 
-// 重写 code 渲染方法
-renderer.code = ({ text, lang }: { text: string; lang?: string }) => {
-  const language = lang && hljs.getLanguage(lang) ? lang : 'plaintext'
-  const highlightedCode = hljs.highlight(text, { language }).value
-  return `<pre><code class="hljs language-${language}">${highlightedCode}</code></pre>`
-}
+const innerHtml = computed(() => marked.parse(value.value || ''))
 
-marked.use({ renderer });
+const postBodyRef = ref<HTMLElement | null>(null)
+const rendStore = useRenderedStore()
+// document.getElementById('post-body-root')?.addEventListener('click', (e) => {
+//   const target = e.target as HTMLElement
+//   console.log(target)
 
-const innerHtml = computed(() => {
-  return marked.parse(value.value || '')
+// })
+
+onMounted(() => {
+  if (postBodyRef.value) {
+    postBodyRef.value.addEventListener('click', async (e) => {
+      const target = e.target as HTMLElement
+      // console.log('点击了:', target)
+      
+      if (target.tagName === 'BUTTON' && target.id.startsWith('code-block-')) {
+        copyCode(target)
+      }
+    })
+  }
 })
 
-const handleChange = () => {
-  // 可以在这里添加额外的处理逻辑
-}
 </script>
 
-<style scoped></style>
+<style scoped>
+.markdown-body{
+  border-radius: 4px;
+}
+</style>

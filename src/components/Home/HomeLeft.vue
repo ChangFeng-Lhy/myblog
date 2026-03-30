@@ -27,7 +27,7 @@
 
 <script setup lang="ts">
 
-import PostCard from "@/components/PostCard.vue";
+import PostCard from "@/components/Post/PostCard.vue";
 
 const data = ["测试1","测试2"]
 
@@ -39,7 +39,6 @@ const data = ["测试1","测试2"]
   justify-content: flex-start;
   flex-direction: column;
   width: 70%;
-  height: 900px;
   background: #6a7bf1;
 }
 
