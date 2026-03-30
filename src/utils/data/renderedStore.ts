@@ -2,9 +2,14 @@
 import { defineStore } from "pinia"
 import { markRaw } from "vue"
 
+interface CodeInfo { 
+    code: string,
+    language: string
+}
+
 export const useRenderedStore = defineStore('rendered', {
     state: (): { 
-        codeList: string[], codeIndex: number,headerIndex:number
+        codeList: CodeInfo[], codeIndex: number,headerIndex:number
     } => ({ 
         codeList: markRaw([]),   // 代码列表
         codeIndex: 0,   // 代码索引
@@ -17,16 +22,16 @@ export const useRenderedStore = defineStore('rendered', {
                 return state.codeList[index]
             }
         },
-        getCodeIndex:(state):number => state.codeIndex++,
         getListLength:(state):number => state.codeList.length,
     },
     actions: {
-        setCodeList(codeList:string[]){
+        setCodeList(codeList:CodeInfo[]){
             this.codeIndex = 0
             this.codeList = codeList
         },
-        addCode(value:string){
+        addCode(value:CodeInfo){
             this.codeList.push(value)
+            return this.codeList.length - 1
         }
     },
 })

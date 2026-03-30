@@ -33,10 +33,14 @@ declare module 'vue' {
     HomeTitle: typeof import('./src/components/Home/HomeTitle.vue')['default']
     LineBorder: typeof import('./src/components/LineBorder.vue')['default']
     PostBody: typeof import('./src/components/Post/PostBody.vue')['default']
+    PostBody1: typeof import('./src/components/Post/PostBody1.vue')['default']
     PostCard: typeof import('./src/components/Post/PostCard.vue')['default']
+    PostLeft: typeof import('./src/components/Post/PostLeft.vue')['default']
+    PostRight: typeof import('./src/components/Post/PostRight.vue')['default']
     PostSidebar: typeof import('./src/components/Post/PostSidebar.vue')['default']
     PostTitle: typeof import('./src/components/Post/PostTitle.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
+    TestCard: typeof import('./src/components/TestCard.vue')['default']
   }
 }

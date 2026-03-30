@@ -51,7 +51,7 @@ a{
   grid-template-columns: 30% 40% 30%;
   align-items: center;
   width: 100%;
-  height: 12vh;
+  height: 50px;
   color: var($basis-color);
   background: transparent;
 }

@@ -5,11 +5,18 @@ import Heard from "@/components/Heard.vue";
 </script>
 
 <template>
-  <Heard/>
-  <PostBody/>
-
+  <div style="overflow-y: auto;">
+    <Heard/>
+    <div class="post-container">
+      <PostBody/>
+    </div>
+  </div>
 </template>
 
 <style scoped>
+.post-container {
+  display: flex;
+  flex-direction: column;
+}
 
 </style>
