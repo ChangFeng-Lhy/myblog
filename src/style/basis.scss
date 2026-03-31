@@ -12,6 +12,12 @@ $bg-img: $bg-img-desktop-light;
 $basis-color: $font-color-light;
 $basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大于10px的 单位均使用这个
 
+:root{
+  --font-color:$font-color-light
+}
+
+
+
 %flex-center {
   display: flex;
   justify-content: center;
@@ -25,6 +31,14 @@ $basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大�
     
     // 桌面设备
     @media (min-width: 768px) {
+
+      @if $isDarkMode == true {
+        --font-color:$font-color-dark
+      }
+      @else {
+        --font-color:$font-color-light
+      }
+
       $basis-color:if(sass($isDarkMode):$font-color-dark;else:$font-color-light;);
       $bg-img:if(sass($isDarkMode):$bg-img-desktop-dark; else:$bg-img-desktop-light;);
       color: $basis-color;

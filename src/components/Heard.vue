@@ -52,7 +52,7 @@ a{
   align-items: center;
   width: 100%;
   height: 50px;
-  color: var($basis-color);
+  color: var(--font-color);
   background: transparent;
 }
 
