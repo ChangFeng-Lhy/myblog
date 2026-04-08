@@ -21,7 +21,7 @@ import PostRight from './PostRight.vue';
     align-items: flex-start;
     gap: 25px;
     margin: 0 auto;
-    margin-top: 80px;
+    margin-top: 20px;
     padding: 30px 0;
     width: 80%;
     max-width: 1400px;

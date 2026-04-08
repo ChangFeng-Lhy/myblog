@@ -2,25 +2,28 @@
 <template>
   <div class="home-left">
     <PostCard
-        head="测试卡片1"
+        :head="markedVueGuide.title"
         category="前端"
-        :labels="data"
-        link="/"
-        content="测试内容测试内容测试内容"
+        :labels="markedVueGuide.labels"
+        link="/Post"
+        :content="markedVueGuide.content"
+        :item="markedVueGuide"
     ></PostCard>
     <PostCard
-        head="测试卡片2"
+        :head="htmlTimerGuide.title"
         category="前端"
-        :labels="data"
-        link="/"
-        content="测试内容测试内容测试内容"
+        :labels="htmlTimerGuide.labels"
+        link="/Post"
+        :content="htmlTimerGuide.content"
+        :item="htmlTimerGuide"
     ></PostCard>
     <PostCard
-        head="测试卡片3"
+        :head="vuePiniaGuide.title"
         category="前端"
-        :labels="data"
-        link="/"
-        content="测试内容测试内容测试内容"
+        :labels="vuePiniaGuide.labels"
+        link="/Post"
+        :content="vuePiniaGuide.content"
+        :item="vuePiniaGuide"
     ></PostCard>
   </div>
 </template>
@@ -28,8 +31,8 @@
 <script setup lang="ts">
 
 import PostCard from "@/components/Post/PostCard.vue";
+import { markedVueGuide,htmlTimerGuide,vuePiniaGuide } from '@/logic/readDocs';
 
-const data = ["测试1","测试2"]
 
 </script>
 

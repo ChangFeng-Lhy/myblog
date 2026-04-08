@@ -16,7 +16,6 @@
 
 .about-title-box{
   max-width: 100%;
-  @include vars.page-title-box(20vh,90%);
 }
 
 .about-title{

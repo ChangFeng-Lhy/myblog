@@ -5,7 +5,7 @@
     </font-awesome-icon>
   </router-link>
   <div class="header-other">
-    <router-link to="/post" class="other-item">文章</router-link>
+    <router-link to="/" class="other-item">文章</router-link>
     <router-link to="/tools" class="other-item">应用</router-link>
     <router-link to="/friendLink" class="other-item">友链</router-link>
     <router-link to="/about" class="other-item">关于</router-link>
@@ -54,6 +54,37 @@ a{
   height: 50px;
   color: var(--font-color);
   background: transparent;
+
+  .header-home{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 30%;
+
+    .home-icon{
+      margin: auto;
+      height: 90%;
+    }
+  }
+
+  .header-other{
+    display: flex;
+    height: 100%;
+
+    .other-item{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 25%;
+      height: 100%;
+      margin: auto;
+    }
+
+    .other-item:hover{
+      background: #6a7bf1;
+    }
+
+  }
 }
 
 .header-basis{
@@ -64,37 +95,11 @@ a{
   background: #6a7bf1;
 }
 
-.header-home{
-  display: flex;
-  justify-content: center;
-  margin: auto;
-  width: 30%;
-}
-
-.header-other{
-  display: flex;
-  height: 100%;
-}
-
 .header-switch{
-}
-
-.home-icon{
-  margin: auto;
-  height: 90%;
-}
-
-.other-item{
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 25%;
   height: 100%;
-  margin: auto;
-}
-.other-item:hover{
-  background: #6a7bf1;
-
 }
 
 </style>

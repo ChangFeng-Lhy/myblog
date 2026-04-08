@@ -8,13 +8,20 @@
 import { ref, computed, onMounted, nextTick, } from 'vue';
 import { marked } from 'marked';
 import { replaceElement } from '@/logic/replaceElement';
-import { markedVueGuide } from '@/logic/readDocs';
+// import { markedVueGuide } from '@/logic/readDocs';
+import { useRunStore } from '@/utils/data/runSore';
 
-const value = markedVueGuide
-console.log(value.content)
+const runSort = useRunStore()
+
+let value = ''
+
+if (runSort.curPost !== null){
+  value = runSort.curPost.content
+}
+
 const contentRef = ref<HTMLElement | null>(null)
 const renderedHtml = computed(() => {
-  return marked.parse(value.content)
+  return marked.parse(value)
 })
 
 onMounted(() => {

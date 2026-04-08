@@ -57,23 +57,13 @@ $basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大�
     }
 }
 
-@mixin page-title-box($height, $with) {
-  margin: auto;
-  display: inline-block;
-  align-items: center;
-  height: $height;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  overflow: hidden;
-  width: $with;
-}
-
-@mixin one-line-title($height, $fontRatio: 0.8) {
+@mixin one-line-title($height, $fontRatio: 0.7) {
   display: block;
   height: $height;
   width: 100%;
   font-size: $height*$fontRatio;
   text-align: center;
+  overflow: hidden;
   line-height: $height;
   margin: auto;
 }

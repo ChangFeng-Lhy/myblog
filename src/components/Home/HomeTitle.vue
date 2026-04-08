@@ -2,7 +2,7 @@
 <template>
   <div class="site-title-box">
     <div class="site-main-title">
-      Chang Feng
+      ChangF
     </div>
     <div class="site-sub-title">
       <em>
@@ -24,19 +24,18 @@
 
 
 .site-title-box{
-  @include vars.page-title-box(50vh,90%);
-  margin-top: 15vh;
+  margin-top: 30px;
   box-sizing: border-box;
 }
 
 .site-main-title{
   color: #baeeff;
-  @include vars.one-line-title(30vh);
+  @include vars.one-line-title(120px);
 }
 
 .site-sub-title{
   color: #dcffff;
-  @include vars.one-line-title(15vh);
+  @include vars.one-line-title(80px);
 }
 
 

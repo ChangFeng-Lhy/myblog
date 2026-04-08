@@ -1,11 +1,11 @@
 
 <template>
-  <router-link :to="link" class="article-card-container">
+  <router-link :to="link" class="article-card-container" @click="update">
     <div class="article-card-head">{{props.head}}</div>
     <div class="line-border-bottom"></div>
-    <div class="card-content-box">
+    <pre class="card-content-box">
       {{props.content}}
-    </div>
+    </pre>
     <div class="line-border-top"></div>
     <div class="card-footer-box">
       <div class="label-container">
@@ -20,7 +20,24 @@
 
 <script setup lang="ts">
 
+import type { Post } from '@/logic/readDocs';
 import '@/style/basis.scss'
+import { useRunStore } from '@/utils/data/runSore';
+
+interface Props{
+  head:string;
+  category:string;
+  link:string;
+  labels:string[];
+  content:string;
+  item:Post;
+}
+
+const props = defineProps<Props>()
+const runSort = useRunStore()
+const update=()=>{
+  runSort.curPost = props.item;
+} 
 
 const computedPath=(path:string)=>{
   switch(path){
@@ -34,16 +51,6 @@ const computedPath=(path:string)=>{
       return "/about";
   }
 }
-
-interface Props{
-  head:string;
-  category:string;
-  link:string;
-  labels:string[];
-  content:string;
-}
-
-const props = defineProps<Props>()
 
 </script>
 
@@ -92,9 +99,11 @@ a{
 
 .card-content-box{
   flex: 1;
-  text-align: start;
-  padding: 10px 0;
   width: 90%;
+  text-align: start;
+  padding: 5px 0;
+  font-size: 1rem;
+  overflow: hidden;
 }
 
 .card-footer-box{
