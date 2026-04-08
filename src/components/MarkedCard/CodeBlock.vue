@@ -16,9 +16,12 @@
 <script lang="ts" setup>
 import { copyCode } from '@/logic/MDRenderer';
 import hljs from 'highlight.js';
-import "highlight.js/styles/lightfair.css"
+import "highlight.js/styles/dark.css"
 import { computed } from 'vue';
+// import javascript from 'highlight.js/lib/languages/javascript';
+import xml from 'highlight.js/lib/languages/xml';
 
+hljs.registerLanguage('vue', xml);
 const props = defineProps<{
     code: string,
     language: string
@@ -35,7 +38,7 @@ const lineCount = computed(():number => {
 .code-block {
     margin: 0 auto;
     width: 100%;
-    background-color: #f5f5f5;
+    background-color: #494848;
 }
 
 .code-block-content {
@@ -58,8 +61,8 @@ const lineCount = computed(():number => {
     }
 
     .line-numbers {
-        width: 30px;
-        padding-right: 10px;
+        width: 20px;
+        padding-right: 5px;
         text-align: right;
         color: #999;
         font-size: 14px;
@@ -75,7 +78,7 @@ const lineCount = computed(():number => {
 
 .code-block-header {
     display: grid;
-    height: 50px;
+    height: 30px;
     grid-template-columns: 30% 70%;
     padding: 0 15px;
 

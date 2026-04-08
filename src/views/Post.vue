@@ -17,6 +17,7 @@ import Heard from "@/components/Heard.vue";
 .post-container {
   display: flex;
   flex-direction: column;
+
 }
 
 </style>

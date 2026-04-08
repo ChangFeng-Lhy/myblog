@@ -2,7 +2,6 @@
 <div class="container">
   <HomeLeft></HomeLeft>
   <HomeRight></HomeRight>
-
 </div>
 
 </template>

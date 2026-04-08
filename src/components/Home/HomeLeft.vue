@@ -39,7 +39,6 @@ const data = ["测试1","测试2"]
   justify-content: flex-start;
   flex-direction: column;
   width: 70%;
-  background: #6a7bf1;
 }
 
 

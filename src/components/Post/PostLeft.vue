@@ -6,13 +6,17 @@
 
 </script>
 
-<style scoped>
+<style lang="scss" scoped>
+
+@use '@/style/basis' as *;
 
 .post-body-left{
-    width: 30%;
+    width: 240px;
+    flex-shrink: 0;
     height: auto;
+    min-height: 200px;
     align-self: flex-start;
-    background: rebeccapurple;
+    border-radius: 10px;
+    @extend %post-background;
 }
-
 </style>

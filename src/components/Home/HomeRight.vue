@@ -15,7 +15,6 @@
 .home-right{
   display: flex;
   flex: 1;
-  background-color: #d18787;
 }
 
 </style>

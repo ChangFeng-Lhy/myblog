@@ -16,14 +16,18 @@ $basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大�
   --font-color:$font-color-light
 }
 
-
-
 %flex-center {
   display: flex;
   justify-content: center;
   flex-direction: column;
   margin: auto;
   width: 100%;
+}
+
+%post-background{
+  background: rgba(228, 236, 236, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 // 统一主题 mixin，通过参数控制

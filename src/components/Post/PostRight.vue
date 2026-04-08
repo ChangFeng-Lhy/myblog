@@ -25,17 +25,19 @@ onMounted(() => {
 
 </script>
 
-<style scoped>
+<style lang="scss" scoped>
+
+@use '@/style/basis' as *;
 
 .post-body-right{
-  width: 70%;
-  min-height: 50vh;
-  padding-left: 10px;
-  background: rgb(249, 248, 248);
+  flex: 1;
+  min-width: 0;
+  padding: 20px 60px;
+  border-radius: 10px;
+  @extend %post-background;
 }
 
 .markdown-body{
-  width: 100%;
   text-align: start;
   border-radius: 4px;
 }

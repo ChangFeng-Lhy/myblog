@@ -58,7 +58,6 @@ a{
 
 .header-basis{
   height: 100%;
-  border: #1f2028 solid 1px;
 }
 
 .header-basis:hover{

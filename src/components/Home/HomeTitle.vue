@@ -27,14 +27,15 @@
   @include vars.page-title-box(50vh,90%);
   margin-top: 15vh;
   box-sizing: border-box;
-  border: #08060d solid 1px;
 }
 
 .site-main-title{
+  color: #baeeff;
   @include vars.one-line-title(30vh);
 }
 
 .site-sub-title{
+  color: #dcffff;
   @include vars.one-line-title(15vh);
 }
 
