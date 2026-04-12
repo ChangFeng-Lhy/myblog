@@ -7,6 +7,7 @@
   </div>
 </template>
 
+
 <script setup lang="ts">
 
 import Heard from "@/components/Heard.vue";
@@ -21,4 +22,6 @@ import AboutBody from "@/components/About/AboutBody.vue";
 .about-container{
   overflow-y: auto;
 }
+
+
 </style>

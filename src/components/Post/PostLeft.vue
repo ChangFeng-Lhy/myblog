@@ -17,6 +17,6 @@
     min-height: 200px;
     align-self: flex-start;
     border-radius: 10px;
-    @extend %post-background;
+    @extend %glass-background;
 }
 </style>

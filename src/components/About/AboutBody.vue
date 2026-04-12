@@ -1,14 +1,12 @@
 
 <template>
   <div class="about-container">
-    <div v-for="(item,index) in infos" :key="index" class="card-box">
-        <p class="card-head">{{item.head}}</p>
-        <div class="card-content">
-          <p v-for="(itemSub,j) in item.content" :key="j" class="content-line">
-            {{itemSub}}
-          </p>
-        </div>
-    </div>
+    <el-row :gutter="20">
+    <el-col :span="6"><div class="grid-content ep-bg-purple" /></el-col>
+    <el-col :span="6"><div class="grid-content ep-bg-purple" /></el-col>
+    <el-col :span="6"><div class="grid-content ep-bg-purple" /></el-col>
+    <el-col :span="6"><div class="grid-content ep-bg-purple" /></el-col>
+  </el-row>
   </div>
 </template>
 
@@ -27,22 +25,35 @@
 
 </script>
 
-<style scoped>
+<style lang="scss" scoped>
+
+@use '@/style/basis' as *;
+
 .about-container{
   min-height: 100vh;
   height: auto;
   width: 80%;
   margin: auto;
   text-align: start;
-  background-color: white;
+  @extend %glass-background;
 }
 
-.card-box{
-  margin-top: 5vh;
-  margin-left: auto;
-  margin-right: auto;
-  width: 70%;
-  border: #aa3bff 1px solid;
+.el-row {
+  width: 80%;
+  margin: auto;
+  margin-bottom: 20px;
+}
+.el-row:last-child {
+  margin-bottom: 0;
+}
+.el-col {
+  border-radius: 4px;
+}
+
+.grid-content {
+  border-radius: 4px;
+  background: black;
+  min-height: 36px;
 }
 
 </style>

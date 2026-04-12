@@ -3,7 +3,7 @@ $font-color-dark: #fdfafa;
 $font-color-light: #000;
 
 // 背景
-$bg-img-desktop-light: url("../assets/background.jpg");
+$bg-img-desktop-light: url("../assets/background4.jpg");
 $bg-img-desktop-dark: url("../assets/background-dark.jpg");
 $bg-img-phone-light: url("../assets/background-phone.jpg");
 $bg-img-phone-dark: url("../assets/background-phone-dark.jpg");
@@ -24,11 +24,13 @@ $basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大�
   width: 100%;
 }
 
-%post-background{
-  background: rgba(228, 236, 236, 0.6);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+%glass-background{
+  background: rgba(228, 236, 236, 0.5);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
 }
+
+
 
 // 统一主题 mixin，通过参数控制
 @mixin apply-theme($isDarkMode: false) {
@@ -66,53 +68,4 @@ $basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大�
   overflow: hidden;
   line-height: $height;
   margin: auto;
-}
-
-// 线边框
-@mixin line-border($position: bottom, $width: 1px, $style: dashed, $color: #ccc) {
-  border: none;
-
-  @if $position ==top {
-    border-top: $width $style $color;
-  }
-
-  @else if $position ==right {
-    border-right: $width $style $color;
-  }
-
-  @else if $position ==bottom {
-    border-bottom: $width $style $color;
-  }
-
-  @else if $position ==left {
-    border-left: $width $style $color;
-  }
-
-  @else if $position ==horizontal {
-    border-top: $width $style $color;
-    border-bottom: $width $style $color;
-  }
-
-  @else if $position ==vertical {
-    border-left: $width $style $color;
-    border-right: $width $style $color;
-  }
-
-  @else {
-    border: $width $style $color;
-  }
-
-  margin-top: 2px;
-  margin-bottom: 3px;
-  width: 100%;
-}
-
-.line-border-bottom {
-  display: inline-block;
-  @include line-border($position: bottom, $width: 2px, $style: dashed, $color: #ccc);
-}
-
-.line-border-top {
-  display: inline-block;
-  @include line-border($position: top, $width: 2px, $style: dashed, $color: #ccc);
 }

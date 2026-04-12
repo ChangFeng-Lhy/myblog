@@ -41,7 +41,7 @@ onMounted(() => {
   min-width: 0;
   padding: 20px 60px;
   border-radius: 10px;
-  @extend %post-background;
+  @extend %glass-background;
 }
 
 .markdown-body{

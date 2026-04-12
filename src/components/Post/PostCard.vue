@@ -1,14 +1,14 @@
 
 <template>
-  <router-link :to="link" class="article-card-container" @click="update">
-    <div class="article-card-head">{{props.head}}</div>
-    <div class="line-border-bottom"></div>
+  <router-link :to="link" class="post-card-container" @click="update">
+    <div class="post-card-head">{{props.head}}</div>
+    <el-divider class="header-divider"> </el-divider>
     <pre class="card-content-box">
       {{props.content}}
     </pre>
-    <div class="line-border-top"></div>
+    <el-divider class="header-divider"> </el-divider>
     <div class="card-footer-box">
-      <div class="label-container">
+      <div class="label-box">
         <router-link  v-for="(item,index) in labels" class="label-item" :to="computedPath(item)" :key="index">
           {{item}}
         </router-link>
@@ -62,7 +62,7 @@ a{
   color: inherit;
 }
 
-.article-card-container {
+.post-card-container {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -82,12 +82,18 @@ a{
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
 }
 
-.article-card-container:hover {
+.post-card-container:hover {
   transform: translateY(-12px) scale(1.02);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
 }
 
-.article-card-head{
+.header-divider{
+  margin-top: 2px;
+  margin-bottom: 0px;
+}
+
+
+.post-card-head{
   display: flex;
   align-items: center;
   justify-content: center;
@@ -101,7 +107,7 @@ a{
   flex: 1;
   width: 90%;
   text-align: start;
-  padding: 5px 0;
+  padding: 2px 0;
   font-size: 1rem;
   overflow: hidden;
 }
@@ -112,19 +118,22 @@ a{
   height: 16%;
   align-items: center;
   grid-template-columns: 70% 30%;
+
+  .label-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    height: 80%;
+    overflow: hidden;
+  }
+
 }
 
 .category-container{
   height: 80%;
 }
 
-.label-container{
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-start;
-  height: 80%;
-  overflow: hidden;
-}
+
 .label-item{
   margin-left: 5%;
 }
