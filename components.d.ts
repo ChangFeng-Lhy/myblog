@@ -13,7 +13,7 @@ declare module 'vue' {
   export interface GlobalComponents {
     AboutBody: typeof import('./src/components/About/AboutBody.vue')['default']
     AboutTitle: typeof import('./src/components/About/AboutTitle.vue')['default']
-    Clock: typeof import('./src/components/Tools/clock.vue')['default']
+    Clock: typeof import('./src/components/Tools/Clock.vue')['default']
     CodeBlock: typeof import('./src/components/MarkedCard/CodeBlock.vue')['default']
     ElAside: typeof import('element-plus/es')['ElAside']
     ElButton: typeof import('element-plus/es')['ElButton']
@@ -33,6 +33,7 @@ declare module 'vue' {
     PostCard: typeof import('./src/components/Post/PostCard.vue')['default']
     PostLeft: typeof import('./src/components/Post/PostLeft.vue')['default']
     PostRight: typeof import('./src/components/Post/PostRight.vue')['default']
+    PostSelect: typeof import('./src/components/Post/PostSelect.vue')['default']
     PostSidebar: typeof import('./src/components/Post/PostSidebar.vue')['default']
     PostTitle: typeof import('./src/components/Post/PostTitle.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']

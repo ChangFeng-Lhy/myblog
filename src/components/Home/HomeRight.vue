@@ -1,11 +1,13 @@
 
 <template>
   <div class="home-right">
-
+    <Clock></Clock>
   </div>
 </template>
 
-<script setup lang="ts">
+<script lang="ts" setup>
+import Clock from '../Tools/Clock.vue';
+
 
 </script>
 

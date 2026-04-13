@@ -1,33 +1,32 @@
 <template>
 <div class="app-header">
-  <router-link to="/" class="header-basis header-home">
-    <font-awesome-icon icon="fa-regular fa-house" class="home-icon">
-    </font-awesome-icon>
-  </router-link>
-  <div class="header-other">
-    <router-link to="/" class="other-item">文章</router-link>
-    <router-link to="/tools" class="other-item">应用</router-link>
-    <router-link to="/friendLink" class="other-item">友链</router-link>
-    <router-link to="/about" class="other-item">关于</router-link>
-  </div>
-  <div class="header-basis header-switch">
-    <el-button size="large" @click="changeTheme">
-      按钮
-    </el-button>
-  </div>
+  <el-row class="header-row" :gutter="0">
+    <el-col :span="15" class="header-brand">
+      <router-link to="/">
+        <span class="brand-text"><em>ChangF</em></span>
+      </router-link>
+    </el-col>
+    <el-col :span="9" class="header-right">
+      <div class="header-nav">
+        <router-link to="/" class="nav-item">首页</router-link>
+        <router-link to="/" class="nav-item"><PostSelect/></router-link>
+        <router-link to="/tools" class="nav-item">应用</router-link>
+        <router-link to="/friendLink" class="nav-item">友链</router-link>
+        <router-link to="/about" class="nav-item">关于</router-link>
+      </div>
+      <div class="header-switch">
+        <el-button size="large" @click="changeTheme">
+          按钮
+        </el-button>
+      </div>
+    </el-col>
+  </el-row>
 </div>
 </template>
 
 <script setup lang="ts">
-
-
-import {FontAwesomeIcon} from "@fortawesome/vue-fontawesome";
-import { library } from '@fortawesome/fontawesome-svg-core'
-
-import { far } from '@fortawesome/free-regular-svg-icons'
-
-library.add(far)
 import {useThemeStore} from "@/utils/data/themeStore.ts";
+import PostSelect from "./Post/PostSelect.vue";
 
 const themeStore = useThemeStore()
 
@@ -47,59 +46,65 @@ a{
 }
 
 .app-header{
-  display: grid;
-  grid-template-columns: 30% 40% 30%;
-  align-items: center;
   width: 100%;
   height: 50px;
   color: var(--font-color);
   background: transparent;
 
-  .header-home{
-    display: flex;
-    justify-content: center;
-    margin: auto;
-    width: 30%;
+  .header-row{
+    height: 100%;
+  }
 
-    .home-icon{
-      margin: auto;
-      height: 90%;
+  .header-brand{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 100%;
+    transition: background-color 0.3s ease;
+
+    .brand-text{
+      margin-left: 100px;
+      font-size: 20px;
+      font-weight: bold;
     }
   }
 
-  .header-other{
+  .header-right{
     display: flex;
     height: 100%;
+  }
 
-    .other-item{
+  .header-nav{
+    display: flex;
+    flex: 1;
+    height: 100%;
+
+    .nav-item{
+      flex: 1;
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 25%;
       height: 100%;
-      margin: auto;
-    }
+      transition: background-color 0.3s ease;
 
-    .other-item:hover{
+      &:hover{
+        background: #6a7bf1;
+      }
+    }
+  }
+
+  .header-switch{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16px;
+    height: 100%;
+    transition: background-color 0.3s ease;
+
+    &:hover{
       background: #6a7bf1;
     }
-
   }
-}
-
-.header-basis{
-  height: 100%;
-}
-
-.header-basis:hover{
-  background: #6a7bf1;
-}
-
-.header-switch{
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100%;
 }
 
 </style>
