@@ -1,43 +1,41 @@
 
 <template>
   <div class="about-container">
+    <div class="about-left">
+      <AboutLeft></AboutLeft>
+    </div>
+    <div class="about-right">
+      <AboutRight></AboutRight>
+    </div>
   </div>
 </template>
 
-<script setup lang="ts">
+<script lang="ts" setup>
+import AboutLeft from './AboutLeft.vue';
+import AboutRight from './AboutRight.vue';
+
 
 
 </script>
 
 <style lang="scss" scoped>
-
 @use '@/style/basis' as *;
 
-.about-container{
-  min-height: 100vh;
-  height: auto;
+.about-container {
+  display: flex;
+  gap: 20px;
   width: 80%;
-  margin: auto;
-  text-align: start;
-  @extend %glass-background;
+  margin: 0 auto;
+  padding-bottom: 20px;
 }
 
-.el-row {
-  width: 80%;
-  margin: auto;
-  margin-bottom: 20px;
-}
-.el-row:last-child {
-  margin-bottom: 0;
-}
-.el-col {
-  border-radius: 4px;
+.about-left {
+  flex: 0 0 25%;
+  min-width: 200px;
 }
 
-.grid-content {
-  border-radius: 4px;
-  background: black;
-  min-height: 36px;
+.about-right {
+  flex: 1;
+  min-width: 300px;
 }
-
 </style>

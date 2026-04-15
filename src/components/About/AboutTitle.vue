@@ -1,30 +1,20 @@
-
 <template>
-<div class="about-title-box">
-  <p class="about-title">关于我</p>
-</div>
+    <div class="test">
+      
+    </div>
 </template>
 
-<script setup lang="ts">
+<script lang="ts" setup>
 
 </script>
 
-
 <style lang="scss" scoped>
-
-@use "@/style/basis" as vars;
-
-.about-title-box{
-  max-width: 100%;
+.test{
+    width: 100%;
+    height: 100px;
+    background: rgb(18, 0, 0);
 }
 
-.about-title{
-  @include vars.one-line-title(15vh);
-}
-
-//.about-sub-title{
-//  @include vars.one-line-title(10vh);
-//}
 
 
 </style>

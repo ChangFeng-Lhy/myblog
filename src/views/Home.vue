@@ -17,6 +17,12 @@ import HomeBody from "../components/Home/HomeBody.vue";
 .home{
   color: inherit;
   overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.home::-webkit-scrollbar {
+  display: none;
 }
 
 </style>

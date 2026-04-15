@@ -1,8 +1,8 @@
 <template>
     <div class="clock-container">
-            <canvas ref="hoursCanvas" class="flip-canvas"></canvas>
-            <canvas ref="minutesCanvas" class="flip-canvas"></canvas>
-            <canvas ref="secondsCanvas" class="flip-canvas"></canvas>
+        <canvas ref="hoursCanvas" class="flip-canvas"></canvas>
+        <canvas ref="minutesCanvas" class="flip-canvas"></canvas>
+        <canvas ref="secondsCanvas" class="flip-canvas"></canvas>
     </div>
 </template>
 

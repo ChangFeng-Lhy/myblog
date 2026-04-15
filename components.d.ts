@@ -11,11 +11,21 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    AboutAvatar: typeof import('./src/components/About/AboutAvatar.vue')['default']
     AboutBody: typeof import('./src/components/About/AboutBody.vue')['default']
+    AboutHead: typeof import('./src/components/About/AboutHead.vue')['default']
+    AboutItem: typeof import('./src/components/About/AboutItem.vue')['default']
+    AboutItemCard: typeof import('./src/components/About/AboutItemCard.vue')['default']
+    AboutLabel: typeof import('./src/components/About/AboutLabel.vue')['default']
+    AboutLabelCard: typeof import('./src/components/About/AboutLabelCard.vue')['default']
+    AboutLeft: typeof import('./src/components/About/AboutLeft.vue')['default']
+    AboutLink: typeof import('./src/components/About/AboutLink.vue')['default']
+    AboutRight: typeof import('./src/components/About/AboutRight.vue')['default']
     AboutTitle: typeof import('./src/components/About/AboutTitle.vue')['default']
     Clock: typeof import('./src/components/Tools/Clock.vue')['default']
     ClockFlip: typeof import('./src/components/Tools/ClockFlip.vue')['default']
     CodeBlock: typeof import('./src/components/MarkedCard/CodeBlock.vue')['default']
+    ElAvatar: typeof import('element-plus/es')['ElAvatar']
     ElButton: typeof import('element-plus/es')['ElButton']
     ElCol: typeof import('element-plus/es')['ElCol']
     ElDivider: typeof import('element-plus/es')['ElDivider']
@@ -35,5 +45,6 @@ declare module 'vue' {
     PostTitle: typeof import('./src/components/Post/PostTitle.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
+    VivoWeather: typeof import('./src/components/Tools/VivoWeather.vue')['default']
   }
 }

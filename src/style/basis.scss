@@ -8,6 +8,8 @@ $bg-img-desktop-dark: url("../assets/background-dark.jpg");
 $bg-img-phone-light: url("../assets/background-phone.jpg");
 $bg-img-phone-dark: url("../assets/background-phone-dark.jpg");
 
+$avatar-img: url("../assets/avatar.jpeg");
+
 $bg-img: $bg-img-desktop-light;
 $basis-color: $font-color-light;
 $basis-size: 1vh; // 在为手机的时候进行调整 所有需要使用px大于10px的 单位均使用这个
