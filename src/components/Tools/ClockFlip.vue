@@ -59,12 +59,12 @@ const drawFont = (
 ) => { 
      // 设置字体样式
     ctx.fillStyle = "#FFFFFF";
-    ctx.font = `bold ${size * 0.8}px Arial`;
+    ctx.font = `bold ${size* 0.8}px Arial`;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    
+    const offsetY = size * 0.05;
     // 绘制当前数值
-    ctx.fillText(value, x, y);
+    ctx.fillText(value, x, y+offsetY);
 };
 
 // 绘制单个翻页卡片
@@ -169,7 +169,6 @@ const updateTime = () => {
     const m = now.getMinutes();
     const s = now.getSeconds();
     
-    // 转换为12小时制
     const displayHours = h;
     const newHours = String(displayHours).padStart(2, '0');
     const newMinutes = String(m).padStart(2, '0');
@@ -269,10 +268,8 @@ let intervalId: number | null = null;
 onMounted(() => {
     // 初始化时间
     updateTime();
-    
     // 开始渲染循环
     render();
-    
     // 每秒检查时间变化
     intervalId = window.setInterval(updateTime, 1000);
 });
@@ -290,7 +287,7 @@ onUnmounted(() => {
 <style scoped>
 .clock-container {
     display: flex;
-    gap: 20px;
+    gap: 10px;
     margin-top: 40px;
     border-radius: 12px;
 }
