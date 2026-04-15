@@ -6,16 +6,6 @@
 
 <script setup lang="ts">
 
-  const infos = [
-    {
-      head: "About1",
-      content: ["1","2","3"],
-    },
-    {
-      head: "About1",
-      content: ["1","2","3"],
-    },
-  ]
 
 </script>
 
