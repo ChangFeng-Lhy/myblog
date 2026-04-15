@@ -14,6 +14,7 @@ declare module 'vue' {
     AboutBody: typeof import('./src/components/About/AboutBody.vue')['default']
     AboutTitle: typeof import('./src/components/About/AboutTitle.vue')['default']
     Clock: typeof import('./src/components/Tools/Clock.vue')['default']
+    ClockFlip: typeof import('./src/components/Tools/ClockFlip.vue')['default']
     CodeBlock: typeof import('./src/components/MarkedCard/CodeBlock.vue')['default']
     ElButton: typeof import('element-plus/es')['ElButton']
     ElCol: typeof import('element-plus/es')['ElCol']

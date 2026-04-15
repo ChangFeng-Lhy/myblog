@@ -6,7 +6,7 @@
 </template>
 
 <script lang="ts" setup>
-import Clock from '../Tools/Clock.vue';
+import Clock from '../Tools/ClockFlip.vue';
 
 
 </script>
