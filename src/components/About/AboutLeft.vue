@@ -1,5 +1,5 @@
 <template>
-    <div class="about-left">
+    <div class="about-left-container">
         <div class="avatar-wrapper">
             <el-avatar
                 :size="180"
@@ -20,7 +20,7 @@ import avatarUrl from '../../assets/avatar.jpeg';
 </script>
 
 <style lang="scss" scoped>
-.about-left {
+.about-left-container {
     width: 100%;
     padding: 10px;
     box-sizing: border-box;
@@ -28,6 +28,7 @@ import avatarUrl from '../../assets/avatar.jpeg';
     .avatar-wrapper {
         display: flex;
         justify-content: center;
+        margin-top: 30px;
         margin-bottom: 20px;
     }
     

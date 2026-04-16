@@ -13,6 +13,9 @@
 </script>
 
 <style lang="scss" scoped>
+@use "./style.scss" as *;
+
+
 .about-labels {
     display: flex;
     flex-wrap: wrap;
@@ -21,7 +24,7 @@
     width: 100%;
     box-sizing: border-box;
     min-height: 100px;
-    background-color: rgba(11, 19, 41, 0.39);
+    background-color: $basis-bg-color;
     border-radius: 12px;
 
     .label-item {
@@ -29,7 +32,7 @@
         justify-content: center;
         align-items: center;
         padding: 8px 16px;
-        background-color: rgba(255, 255, 255, 0.15);
+        background-color: rgb(27 42 57 / 20%);;
         color: white;
         border-radius: 8px;
         font-size: 14px;

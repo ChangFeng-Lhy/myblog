@@ -26,16 +26,30 @@ import AboutRight from './AboutRight.vue';
   gap: 20px;
   width: 80%;
   margin: 0 auto;
-  padding-bottom: 20px;
+  height: calc(100vh - 60px);
+  overflow: hidden;
+}
+
+%hidden-silder {
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 .about-left {
   flex: 0 0 25%;
   min-width: 200px;
+  @extend %hidden-silder;
 }
 
 .about-right {
   flex: 1;
   min-width: 300px;
+  @extend %hidden-silder;
 }
+
 </style>
